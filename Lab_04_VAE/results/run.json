@@ -1,0 +1,13 @@
+{
+  "mode": "full",
+  "platform": "macOS-14.4-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.11.14",
+  "elapsed_seconds": 150.36,
+  "torch": "2.11.0",
+  "device": "mps",
+  "epochs": 10,
+  "batch": 32,
+  "train_images": 4000,
+  "validation_images": 192
+}

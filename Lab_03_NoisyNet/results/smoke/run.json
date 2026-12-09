@@ -1,0 +1,12 @@
+{
+  "mode": "smoke",
+  "platform": "macOS-14.4-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.11.14",
+  "elapsed_seconds": 7.42,
+  "tensorflow": "2.21.0",
+  "keras": "3.14.1",
+  "device": "/CPU:0",
+  "epochs": 1,
+  "batch": 128
+}

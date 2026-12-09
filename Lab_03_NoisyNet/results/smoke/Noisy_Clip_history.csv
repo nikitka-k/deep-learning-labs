@@ -1,0 +1,2 @@
+model,epoch,train_loss,train_accuracy,val_accuracy,val_loss,mean_grad_raw,mean_grad_used,train_seconds
+Noisy + global clip,1,2.2983259064810615,0.12428571428571429,0.12000000000000005,2.29286847114563,0.491409569978714,0.491409569978714,0.4126536250114441

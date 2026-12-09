@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.py[cod]
+*.part
+*.tmp
+*.zip
+/datasets/*
+!/datasets/README.md
+**/models/smoke/
+*.resume.pt

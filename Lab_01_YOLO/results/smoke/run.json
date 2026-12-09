@@ -1,0 +1,11 @@
+{
+  "mode": "smoke",
+  "platform": "macOS-14.4-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.11.14",
+  "elapsed_seconds": 57.18,
+  "torch": "2.11.0",
+  "ort": "1.23.2",
+  "mps": true,
+  "quantized_convolutions": 88
+}

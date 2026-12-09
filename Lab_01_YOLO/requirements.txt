@@ -1,0 +1,14 @@
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.3.228
+onnx==1.19.1
+onnxruntime==1.23.2
+pycocotools==2.0.11
+imageio-ffmpeg==0.6.0
+opencv-python==4.13.0.92
+numpy==2.4.6
+jupyterlab==4.5.7
+nbclient==0.10.4
+ipykernel==7.4.0
+matplotlib==3.11.0
+pandas==3.0.2
